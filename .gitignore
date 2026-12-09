@@ -13,3 +13,22 @@ backend/kepler/web/
 .env
 .ruff_cache/
 frontend/*.tsbuildinfo
+
+# --- added by Claude: keep secrets, deps and builds out ---
+node_modules/
+.env
+.env.*
+!.env.example
+*.pem
+.venv/
+venv/
+__pycache__/
+.DS_Store
+*.log
+dist/
+build/
+release/
+out/
+.godot/
+*.blend1
+.cache/
